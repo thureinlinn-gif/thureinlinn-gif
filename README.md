@@ -5,7 +5,7 @@
 <div align="center">
 
 # 👋 Computer Science Student @ Drexel University
-### 🎯 Seeking Spring/Summer 2026 Co-op (6 months)
+### 🎯 Seeking Spring/Summer 2027 Co-op (6 months)
 **GPA: 3.8+ | Dean's List | STAR Scholar | Expected Graduation: June 2029**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thu-rein-linn-33950221b/)
@@ -16,7 +16,7 @@
 
 ---
 
-## 🎯 Open to Co-op Roles (Mar 2026 - Sept 2026)
+## 🎯 Open to Co-op Roles (Mar 2027 - Sept 2027)
 
 <div align="center">
 
