@@ -41,7 +41,7 @@
 
 **📍 Location:** Philadelphia, PA (Open to remote & relocation)  
 **💼 Work Authorization:** US Authorized  
-**⏰ Availability:** 6-month commitment (Mar - Sept 2026)
+
 
 </div>
 
