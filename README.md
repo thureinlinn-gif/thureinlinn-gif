@@ -16,7 +16,7 @@
 
 ---
 
-## 🎯 Open to Co-op Roles (Mar 2027 - Sept 2027)
+## 🎯 Open to Internship Roles 
 
 <div align="center">
 
