@@ -282,8 +282,8 @@ CS570 Graduate Course
 
 <div align="center">
 
-### 🚀 Ready for Spring/Summer 2026 Co-op 🚀
-**6-Month Commitment** | **March 2026 - September 2026** | **Full-Time (40 hrs/week)**
+### 🚀 Ready for Summer 2027 Internship 🚀
+ **Full-Time (40 hrs/week)**
 
 [![Email Me](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tl989@drexel.edu)
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://thureinlinn.netlify.app/#hero)
