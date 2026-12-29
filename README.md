@@ -1,318 +1,70 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Thu%20Rein%20Linn&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32" width="100%"/>
-</div>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Thu Rein Linn</h1>
+
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
+
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=thureinlinn-gif"><img src="https://www.gitskins.com/api/section/stats?username=thureinlinn-gif&theme=github-dark&mode=dark" alt="thureinlinn-gif's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=thureinlinn-gif&theme=nightowl&hide_border=true&cache_seconds=86400" alt="thureinlinn-gif's GitHub Streak" width="49%" />
+</p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=thureinlinn-gif&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=thureinlinn-gif&theme=github-dark&mode=dark" alt="Thu Rein Linn's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=thureinlinn-gif&theme=github-dark&mode=dark" alt="thureinlinn-gif's Activity Graph" />
+</p>
+
+## 🛠️ Languages & Tools
+
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
+
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=thureinlinn-gif&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=thureinlinn-gif&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=thureinlinn-gif&theme=github-dark&mode=dark" />
+</picture>
 
 <div align="center">
-
-# 👋 Computer Science Student @ Drexel University
-### 🎯 Seeking Summer 2027 Internship
-**GPA: 3.8+ | Dean's List | STAR Scholar | Expected Graduation: June 2029**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thu-rein-linn-33950221b/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://thurein-linn-portfolio.netlify.app/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tl989@drexel.edu)
-
+  <!---->
 </div>
 
----
+<p align="center"><sub>Thu Rein Linn · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=thureinlinn-gif">GitSkins</a></sub></p>
 
-## 🎯 Open to Internship Roles 
+<!-- gitskins:architecture -->
+### How [semiconductor-shock-monitor](https://github.com/thureinlinn-gif/semiconductor-shock-monitor) works
 
-<div align="center">
+This is a research pipeline, not an app-style product, that asks whether chip stocks move abnormally after geopolitical news.
 
-<table style="width:100%; border-collapse: collapse; margin: 20px 0;">
-  <tr style="background-color: #f8f9fa; text-align: center; font-weight: bold;">
-    <td style="width:33%; padding: 15px; border: 1px solid #ddd;">🤖 AI/ML & Data Science</td>
-    <td style="width:33%; padding: 15px; border: 1px solid #ddd;">💻 Software Engineering</td>
-    <td style="width:33%; padding: 15px; border: 1px solid #ddd;">🔧 IT Support & Systems</td>
-  </tr>
-  <tr>
-    <td style="padding: 15px; border: 1px solid #ddd; vertical-align: top;">
-      • AI/ML Developer<br>• Data Scientist<br>• Machine Learning Engineer<br>• Data Analyst<br>• Research Scientist
-    </td>
-    <td style="padding: 15px; border: 1px solid #ddd; vertical-align: top;">
-      • Full-Stack Developer<br>• Software Engineer<br>• Backend Developer<br>• QA/Test Engineer<br>• Java Developer
-    </td>
-    <td style="padding: 15px; border: 1px solid #ddd; vertical-align: top;">
-      • IT Support Specialist<br>• Systems Administrator<br>• Database Administrator<br>• Technical Support<br>• Digital Production Designer
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/thureinlinn-gif/semiconductor-shock-monitor"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/repo-diagram/image?owner=thureinlinn-gif&amp;repo=semiconductor-shock-monitor&amp;theme=dark&amp;v=1798511169878">
+  <img alt="Architecture diagram of thureinlinn-gif/semiconductor-shock-monitor" src="https://www.gitskins.com/api/repo-diagram/image?owner=thureinlinn-gif&amp;repo=semiconductor-shock-monitor&amp;theme=light&amp;v=1798511169878">
+</picture></a>
 
-**📍 Location:** Philadelphia, PA (Open to remote & relocation)  
-**💼 Work Authorization:** US Authorized  
-
-
-</div>
-
----
-
-## 💡 What I Bring
-
-<table>
-<tr>
-<td width="25%" align="center">
- 
-### 📊 Proven Impact
-**20-40%** efficiency gains
-across all roles
-</td>
-<td width="25%" align="center">
- 
-### 🚀 Fast Execution
-Built production apps
-in **36-hour** sprints
-</td>
-<td width="25%" align="center">
- 
-### 🏆 Academic Excellence
-**3.8+ GPA**, Dean's List
-First Place IEEE Winner
-</td>
-<td width="25%" align="center">
- 
-### 👥 Leadership
-President of **50+ member**
-tech organization
-</td>
-</tr>
-</table>
-
----
-
-## 🛠️ Technical Skills
-<div align="center">
-
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-
-### AI/ML & Data Science
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white)
-![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=Power%20BI&logoColor=white)
-
-### Web & Software Development
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=Jupyter&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
-
-</div>
-
----
-
-## 💼 Experience Highlights
-
-<table>
-<tr>
-<td width="33%">
-### 🧠 ML Research
-**Algoverse AI**
-Jun 2025 - Present
-Video-language modeling
-Benchmarked on YouCook2
-PyTorch, TensorFlow
-</td>
-<td width="33%">
-### 💻 Software Dev
-**UPenn Neuroscience Lab**
-Oct 2025 - Present
-Full-stack platform
-30+ participants
-**20% accuracy boost**
-</td>
-<td width="33%">
-### 🔧 IT Support
-**Drexel TechServ**
-Jan 2025 - Present
-Refurbished 15 PCs
-Genius Bar support
-Hardware troubleshooting
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="33%">
-### 📊 Data Analysis
-**ThinkNeuro**
-Sep - Dec 2025
-R pipeline, 200+ papers
-Statistical analysis
-Identified **15% decline**
-</td>
-<td width="33%">
-### 🎓 Teaching
-**Drexel CS570 TA**
-Sep 2025 - Present
-20+ grad students
-Python mentoring
-**10% improvement**
-</td>
-<td width="33%">
-### 🔬 Research
-**STAR Scholars**
-Jun - Aug 2025
-Python simulations
-**88-90% accuracy**
-100 virtual agents
-</td>
-</tr>
-</table>
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-| Project | Technologies | Impact |
-|---------|-------------|--------|
-| **🏥 [NexaHealth](https://github.com/thureinlinn-gif/NexaHealth-Project)** - ML Wound Assessment | TensorFlow, Python, OpenCV | Hackathon winner, VC pitch |
-| **🧘 [MindEd](https://github.com/thureinlinn-gif/MindEd)** - Mental Wellness AI | React, TypeScript, Gemini API | 0-100% health scoring |
-| **🏦 [Banking System](https://github.com/thureinlinn-gif/Banking_App_with_TDD)** - Java Application | Java, JUnit, OOP | 98% line coverage, 300+ tests |
-| **🗺️ [Pizza Map](https://github.com/thureinlinn-gif/Pizza-Map)** - Interactive Web App | JavaScript, Google Maps API | 35% discoverability increase |
-| **📦 [Smart Inventory](https://github.com/thureinlinn-gif/SMART-Inventory-Management-System)** - Real-time Dashboard | JavaScript, HTML, CSS, Camera API | 20% usability improvement |
-| **♻️ [EcoDragon Quest](https://github.com/thureinlinn-gif/EcoDragon-Quest)** - Gamified Sustainability App | HTML, CSS, JavaScript, Chart.js, Gemini API | 15% engagement boost, 40+ users |
-| **🧬 [STAR Scholars](https://github.com/thureinlinn-gif/Drexel_STAR_Research_Project)** - Neuroscience Simulation | Python, Data Processing | 88-90% accuracy in behavioral modeling |
-| **💾 [Grades Database](https://github.com/thureinlinn-gif/Interactive-Grades-Database)** - C Programming | C, Data Structures, Valgrind | Command-line CRUD system |
-| **📁 [Directory Indexer](https://github.com/thureinlinn-gif/Recursive-Directory-Indexer)** - Bash Automation | Bash, JSON, jq | System admin tool |
-
-</div>
-
----
-
-## 🏆 Recognition
-
-<div align="center">
-
-🥇 **First Place** - IEEE Scratch Competition (Oct 2024)  
-🎓 **Dean's List** - Spring 2025  
-🔬 **STAR Scholar** - Research Grant Recipient  
-🎖️ **Honors Program** - Drexel University
-
-</div>
-
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-![](https://github-readme-stats.vercel.app/api?username=thureinlinn-gif&theme=react&hide_border=false&include_all_commits=true&count_private=true&hide=issues)
-![](https://github-readme-streak-stats.herokuapp.com/?user=thureinlinn-gif&theme=react&hide_border=false)
-
-</div>
-
----
-
-## 🎯 Why Recruit Me?
-
-I'm a **high-energy, results-driven** Drexel CS student who delivers fast and clean code while being easy to work with.
-
-**In short:**  
-- I turn ideas into working products quickly (36-hour hackathon wins)  
-- I make things **20-40% better** (efficiency, accuracy, usability)  
-- I write **reliable, well-tested code** (98% coverage, production-ready)  
-- I'm **versatile**: AI/ML + full-stack + IT support  
-- I lead teams, mentor others, and thrive in fast-moving environments  
-
-**Bottom line:**  
-You get a **dependable, quick-learning contributor** who cares about quality and impact — ready to add value from day one.
-
----
-
-## 📈 What Employers Say
-
-> *"Improved data accuracy by 20% and streamlined our research workflows"* - **UPenn Neuroscience Lab**  
-> *"Boosted student comprehension by 10% through clear technical communication"* - **Drexel University**  
-> *"Built production-ready system with 98% code coverage"* - **Software Engineering Project**
-
----
-
-## 🌟 Currently
-
-<table>
-<tr>
-<td width="33%" align="center">
-### 👨‍💼 President
-Drexel Society of
-Computational Neuroscience
-*50+ members*
-</td>
-<td width="33%" align="center">
-### 📊 Analyst
-Drexel Consulting Group
-*Business analytics*
-</td>
-<td width="33%" align="center">
-### 👨‍🏫 Teaching Assistant
-CS570 Graduate Course
-*20+ students*
-</td>
-</tr>
-</table>
-
----
-
-## 📫 Let's Connect!
-
-<div align="center">
-
-### 🚀 Ready for Summer 2027 Internship 🚀
- **Full-Time (40 hrs/week)**
-
-[![Email Me](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tl989@drexel.edu)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://thureinlinn.netlify.app/#hero)
-
-**📍 Based in Philadelphia, PA** | **Open to Remote & Relocation**  
-**💼 US Work Authorization** | **🎓 Graduating June 2029**
-
-</div>
-
----
-
-<div align="center">
-
-### 💼 Open Roles I'm flexible and eager to contribute and learn generally
-**AI/ML:** AI Developer • ML Engineer • Data Scientist • Research Scientist  
-**Software Engineering:** Full-Stack Developer • Frontend Engineer •Backend Engineer • Software Engineer • QA Engineer  
-**IT/Systems:** IT Support Specialist • Systems Administrator • Database Administrator • Technical Support
-
-*Interested in discussing opportunities? Let's talk!*
-
----
-
-### ⚡ Quick Stats
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=thureinlinn-gif&theme=react&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
----
-
-**"Turning complex problems into elegant solutions, one line of code at a time."**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
-
-</div>
+<sub>Drawn from the code by <a href="https://www.gitskins.com">GitSkins</a></sub>
+<!-- /gitskins:architecture -->
